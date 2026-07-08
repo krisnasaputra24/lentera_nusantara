@@ -1,0 +1,570 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lentera Nusantara | Menerangi Warisan Budaya di Era Digital</title>
+    <meta
+      name="description"
+      content="Lentera Nusantara adalah blog digital yang memperkenalkan seni, budaya, dan tradisi Indonesia melalui artikel, galeri, video, dan portofolio karya."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Open+Sans:wght@400;500;600;700&family=Poppins:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+    />
+    <link rel="stylesheet" href="css/style.css" />
+  </head>
+  <body>
+    <div class="loader" id="loader">
+      <div class="loader__spinner"></div>
+    </div>
+
+    <header class="site-header">
+      <nav class="navbar container">
+        <a href="#home" class="logo" aria-label="Lentera Nusantara">
+          <img src="assets/icons/logo.svg" alt="Logo Lentera Nusantara" />
+          <span>Lentera Nusantara</span>
+        </a>
+
+        <button class="nav-toggle" aria-label="Buka menu" aria-expanded="false">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <div class="nav-links">
+          <a href="#home">Beranda</a>
+          <a href="#about">Tentang</a>
+          <a href="#articles">Artikel Budaya</a>
+          <a href="#gallery">Galeri</a>
+          <a href="#portfolio">Portofolio</a>
+          <a href="#contact">Kontak</a>
+        </div>
+
+        <div class="nav-actions">
+          <label class="search-box" aria-label="Cari artikel">
+            <i class="fa-solid fa-magnifying-glass"></i>
+            <input type="search" id="article-search" placeholder="Cari artikel" />
+          </label>
+          <button class="theme-toggle" id="theme-toggle" aria-label="Mode gelap">
+            <i class="fa-solid fa-moon"></i>
+          </button>
+        </div>
+      </nav>
+    </header>
+
+    <main id="home">
+      <section class="hero">
+        <div class="hero__overlay"></div>
+        <div class="container hero__content reveal">
+          <p class="eyebrow">Media Digital Eksplorasi Budaya</p>
+          <h1>Lentera Nusantara</h1>
+          <p class="hero__subtitle">
+            "Menjelajahi Kekayaan Seni dan Budaya Indonesia Melalui Media Digital."
+          </p>
+          <div class="hero__actions">
+            <a href="#articles" class="btn btn--primary">Jelajahi Artikel</a>
+            <a href="#gallery" class="btn btn--secondary">Lihat Galeri</a>
+          </div>
+          <div class="hero__stats">
+            <div>
+              <strong data-count="120">0</strong>
+              <span>Artikel</span>
+            </div>
+            <div>
+              <strong data-count="85">0</strong>
+              <span>Galeri</span>
+            </div>
+            <div>
+              <strong data-count="18">0</strong>
+              <span>Kategori</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section section--alt">
+        <div class="container about-grid reveal">
+          <div>
+            <p class="section-label">Tentang Blog</p>
+            <h2>Tentang Lentera Nusantara</h2>
+            <p>
+              Lentera Nusantara merupakan media komunikasi digital yang menghadirkan
+              informasi mengenai seni, budaya, tradisi, dan kearifan lokal Indonesia
+              dalam bentuk artikel, foto, video, infografis, serta portofolio karya
+              kreatif. Blog ini bertujuan mengajak masyarakat, khususnya generasi
+              muda, untuk lebih mengenal dan melestarikan budaya Indonesia.
+            </p>
+            <p>
+              Dari batik hingga rumah adat, dari angklung hingga festival tradisi,
+              setiap cerita kami hadir untuk memperkuat identitas bangsa di era digital.
+            </p>
+          </div>
+          <div class="about-illustration">
+            <img src="assets/img/budaya_nusantara.jpg" alt="Ilustrasi budaya Nusantara" loading="lazy" />
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-label">Kategori Budaya</p>
+            <h2>Eksplorasi Warisan dalam Delapan Jejak Budaya</h2>
+          </div>
+          <div class="card-grid categories-grid">
+            <article class="card reveal">
+              <i class="fa-solid fa-shoe-prints"></i>
+              <h3>Tari Tradisional</h3>
+              <p>Jejak gerak yang mengandung cerita, nilai, dan identitas komunitas.</p>
+              <a href="#articles" class="text-link">Selengkapnya</a>
+            </article>
+            <article class="card reveal">
+              <i class="fa-solid fa-guitar"></i>
+              <h3>Musik Tradisional</h3>
+              <p>Suara yang menyejarah, membangun ruang bagi kenangan kolektif.</p>
+              <a href="#articles" class="text-link">Selengkapnya</a>
+            </article>
+            <article class="card reveal">
+              <i class="fa-solid fa-house"></i>
+              <h3>Rumah Adat</h3>
+              <p>Mengenal bentuk arsitektur yang mencerminkan filosofi hidup masyarakat.</p>
+              <a href="#articles" class="text-link">Selengkapnya</a>
+            </article>
+            <article class="card reveal">
+              <i class="fa-solid fa-bowl-food"></i>
+              <h3>Kuliner Nusantara</h3>
+              <p>Rasa dan tradisi yang berpadu menjadi identitas cita rasa daerah.</p>
+              <a href="#articles" class="text-link">Selengkapnya</a>
+            </article>
+            <article class="card reveal">
+              <i class="fa-solid fa-book-open"></i>
+              <h3>Cerita Rakyat</h3>
+              <p>Wawasan moral dan simbol kearifan yang diwariskan dari generasi ke generasi.</p>
+              <a href="#articles" class="text-link">Selengkapnya</a>
+            </article>
+            <article class="card reveal">
+              <i class="fa-solid fa-campground"></i>
+              <h3>Festival Budaya</h3>
+              <p>Perayaan yang menghidupkan semangat lokal melalui seni dan ritual.</p>
+              <a href="#articles" class="text-link">Selengkapnya</a>
+            </article>
+            <article class="card reveal">
+              <i class="fa-solid fa-palette"></i>
+              <h3>Kerajinan Tradisional</h3>
+              <p>Kehalusan tangan yang menghasilkan karya penuh makna dan estetika.</p>
+              <a href="#articles" class="text-link">Selengkapnya</a>
+            </article>
+            <article class="card reveal">
+              <i class="fa-solid fa-leaf"></i>
+              <h3>Kearifan Lokal</h3>
+              <p>Nilai-nilai bertahan lama dalam kehidupan modern yang terus berkembang.</p>
+              <a href="#articles" class="text-link">Selengkapnya</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="articles" class="section section--alt">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-label">Artikel Unggulan</p>
+            <h2>Wawasan Budaya yang Menyala</h2>
+          </div>
+          <div class="filters reveal">
+            <button class="filter-btn active" data-filter="all">Semua</button>
+            <button class="filter-btn" data-filter="batik">Batik</button>
+            <button class="filter-btn" data-filter="tari">Tari</button>
+            <button class="filter-btn" data-filter="rumah">Rumah Adat</button>
+            <button class="filter-btn" data-filter="musik">Musik</button>
+            <button class="filter-btn" data-filter="kuliner">Kuliner</button>
+          </div>
+
+          <div class="card-grid article-grid">
+            <article class="card article-card reveal" data-category="batik">
+              <img src="assets/img/batik.jpeg" alt="Pameran batik Indonesia" loading="lazy" />
+              <div class="card__body">
+                <span class="pill">Batik</span>
+                <h3>Mengenal Filosofi Batik Indonesia</h3>
+                <p class="meta">Oleh Rina Sari • 14 Juli 2026 • 5 menit baca</p>
+                <p>Setiap motif batik menyimpan misteri sejarah, simbol, dan nilai estetika yang memengaruhi cara kita memahami identitas budaya.</p>
+                <a href="#" class="btn btn--small">Baca Selengkapnya</a>
+              </div>
+            </article>
+            <article class="card article-card reveal" data-category="tari">
+              <img src="assets/img/tari_pendet.jpg" alt="Tari tradisional Bali" loading="lazy" />
+              <div class="card__body">
+                <span class="pill">Tari</span>
+                <h3>Keindahan Tari Pendet dari Bali</h3>
+                <p class="meta">Oleh I Made Dharma • 11 Juli 2026 • 4 menit baca</p>
+                <p>Gerak yang lembut dan penuh makna ini menjadi salah satu simbol keharmonisan masyarakat Bali dalam menjalani kehidupan.</p>
+                <a href="#" class="btn btn--small">Baca Selengkapnya</a>
+              </div>
+            </article>
+            <article class="card article-card reveal" data-category="adat">
+              <img src="assets/img/ngaben.jpg" alt="Upacara adat Indonesia" loading="lazy" />
+              <div class="card__body">
+                <span class="pill">Upacara Adat</span>
+                <h3>Tradisi Ngaben yang Sarat Makna</h3>
+                <p class="meta">Oleh Ni Putu Laksmi • 8 Juli 2026 • 6 menit baca</p>
+                <p>Ngaben bukan sekadar ritual pemakaman, tetapi juga wujud penghormatan dan pelimpahan doa bagi roh yang berangkat.</p>
+                <a href="#" class="btn btn--small">Baca Selengkapnya</a>
+              </div>
+            </article>
+            <article class="card article-card reveal" data-category="rumah">
+              <img src="assets/img/rumah_gadang.jpg" alt="Rumah adat Minangkabau" loading="lazy" />
+              <div class="card__body">
+                <span class="pill">Rumah Adat</span>
+                <h3>Pesona Rumah Gadang</h3>
+                <p class="meta">Oleh Sinta Wulandari • 6 Juli 2026 • 5 menit baca</p>
+                <p>Rumah Gadang menjadi bukti bahwa arsitektur tradisional dapat menjadi simbol identitas yang kuat dalam masyarakat Minangkabau.</p>
+                <a href="#" class="btn btn--small">Baca Selengkapnya</a>
+              </div>
+            </article>
+            <article class="card article-card reveal" data-category="musik">
+              <img src="assets/img/angklung.jpeg" alt="Angklung dan musik tradisional" loading="lazy" />
+              <div class="card__body">
+                <span class="pill">Musik</span>
+                <h3>Angklung, Warisan Dunia dari Indonesia</h3>
+                <p class="meta">Oleh Damar Prasetyo • 3 Juli 2026 • 4 menit baca</p>
+                <p>Dengan nada yang lembut dan harmonis, angklung menghadirkan pengalaman musikal yang sarat dengan nilai kebersamaan.</p>
+                <a href="#" class="btn btn--small">Baca Selengkapnya</a>
+              </div>
+            </article>
+            <article class="card article-card reveal" data-category="kuliner">
+              <img src="assets/img/kuliner_nusantara.jpg" alt="Kuliner tradisional Nusantara" loading="lazy" />
+              <div class="card__body">
+                <span class="pill">Kuliner</span>
+                <h3>Kuliner Nusantara yang Mendunia</h3>
+                <p class="meta">Oleh Fajar Rahman • 1 Juli 2026 • 3 menit baca</p>
+                <p>Rendang, nasi goreng, dan sate adalah bagian dari perjalanan rasa yang menjembatani budaya di berbagai belahan dunia.</p>
+                <a href="#" class="btn btn--small">Baca Selengkapnya</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="gallery" class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-label">Galeri Budaya</p>
+            <h2>Potret Visual Warisan Nusantara</h2>
+          </div>
+          <div class="gallery-grid">
+            <figure class="gallery-item reveal"><img src="assets/img/batik.jpeg" alt="Batik tradisional Indonesia" loading="lazy" /></figure>
+            <figure class="gallery-item reveal"><img src="assets/img/ngaben.jpg" alt="Upacara adat Nusantara" loading="lazy" /></figure>
+            <figure class="gallery-item reveal"><img src="assets/img/batik.jpeg" alt="Motif batik khas Nusantara" loading="lazy" /></figure>
+            <figure class="gallery-item reveal"><img src="assets/img/rumah_gadang.jpg" alt="Arsitektur rumah adat" loading="lazy" /></figure>
+            <figure class="gallery-item reveal"><img src="assets/img/tari_pendet.jpg" alt="Tari tradisional Indonesia" loading="lazy" /></figure>
+            <figure class="gallery-item reveal"><img src="assets/img/kuliner_nusantara.jpg" alt="Kuliner tradisional Nusantara" loading="lazy" /></figure>
+            <figure class="gallery-item reveal"><img src="assets/img/angklung.jpeg" alt="Musik tradisional Indonesia" loading="lazy" /></figure>
+            <figure class="gallery-item reveal"><img src="assets/img/rumah_gadang.jpg" alt="Kearifan lokal melalui arsitektur" loading="lazy" /></figure>
+            <figure class="gallery-item reveal"><img src="assets/img/batik.jpeg" alt="Pameran seni budaya" loading="lazy" /></figure>
+            <figure class="gallery-item reveal"><img src="assets/img/kuliner_nusantara.jpg" alt="Kesenian kuliner Nusantara" loading="lazy" /></figure>
+            <figure class="gallery-item reveal"><img src="assets/img/tari_pendet.jpg" alt="Kesenian dan kearifan lokal" loading="lazy" /></figure>
+            <figure class="gallery-item reveal"><img src="assets/img/ngaben.jpg" alt="Seni pertunjukan budaya" loading="lazy" /></figure>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-label">Video Budaya</p>
+            <h2>Menonton Warisan dalam Gerak dan Suara</h2>
+          </div>
+          <div class="video-grid">
+            <article class="video-card reveal">
+              <a href="https://www.youtube.com/results?search_query=Tari+Tradisional+Indonesia" target="_blank" rel="noopener noreferrer" class="video-card__link">
+                <img class="video-card__thumb" src="https://img.youtube.com/vi/2Z4m4jkLx3E/hqdefault.jpg" alt="Thumbnail video tari tradisional Indonesia" loading="lazy" />
+                <div class="video-card__body">
+                  <h3>Pesona Tari Tradisional Indonesia</h3>
+                  <p>Perjalanan visual menelusuri keindahan gerakan dalam setiap daerah.</p>
+                </div>
+              </a>
+            </article>
+            <article class="video-card reveal">
+              <a href="https://www.youtube.com/results?search_query=Angklung+Musik+Tradisional+Indonesia" target="_blank" rel="noopener noreferrer" class="video-card__link">
+                <img class="video-card__thumb" src="https://img.youtube.com/vi/8WBTw4s0xk0/hqdefault.jpg" alt="Thumbnail video musik tradisional Indonesia" loading="lazy" />
+                <div class="video-card__body">
+                  <h3>Melodi Angklung dan Musik Nusantara</h3>
+                  <p>Suara yang menebarkan rasa gotong royong dan kebersamaan.</p>
+                </div>
+              </a>
+            </article>
+            <article class="video-card reveal">
+              <a href="https://www.youtube.com/results?search_query=Sejarah+Batik+Indonesia" target="_blank" rel="noopener noreferrer" class="video-card__link">
+                <img class="video-card__thumb" src="https://img.youtube.com/vi/3JZ_D3ELw1Y/hqdefault.jpg" alt="Thumbnail video sejarah batik Indonesia" loading="lazy" />
+                <div class="video-card__body">
+                  <h3>Sejarah dan Filosofi Batik</h3>
+                  <p>Memahami makna motif melalui narasi visual yang hangat dan informatif.</p>
+                </div>
+              </a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-label">Infografis</p>
+            <h2>Visualisasi Cepat untuk Memahami Budaya</h2>
+          </div>
+          <div class="card-grid infographic-grid">
+            <article class="card reveal">
+              <h3>Persebaran Rumah Adat Indonesia</h3>
+              <p>Menampilkan keragaman arsitektur dan distribusinya di berbagai wilayah.</p>
+            </article>
+            <article class="card reveal">
+              <h3>Jenis Alat Musik Tradisional</h3>
+              <p>Informasi ringkas tentang alat musik dan asalnya dari pulau-pulau Indonesia.</p>
+            </article>
+            <article class="card reveal">
+              <h3>Sejarah Batik Indonesia</h3>
+              <p>Jejak perjalanan batik dari masa ke masa dalam satu visual yang jelas.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="portfolio" class="section section--alt">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-label">Portofolio</p>
+            <h2>Karya Digital yang Mengangkat Identitas Budaya</h2>
+          </div>
+          <div class="card-grid portfolio-grid">
+            <article class="card portfolio-card reveal">
+              <h3>Poster Budaya</h3>
+              <p>Material promosi visual yang menggabungkan estetika dan informasi.</p>
+              <button class="btn btn--small">Lihat Detail</button>
+            </article>
+            <article class="card portfolio-card reveal">
+              <h3>Fotografi</h3>
+              <p>Dokumentasi visual yang mengabadikan momen budaya secara autentik.</p>
+              <button class="btn btn--small">Lihat Detail</button>
+            </article>
+            <article class="card portfolio-card reveal">
+              <h3>Motion Graphic</h3>
+              <p>Seri audiovisual pendek yang membantu menyampaikan pesan budaya secara dinamis.</p>
+              <button class="btn btn--small">Lihat Detail</button>
+            </article>
+            <article class="card portfolio-card reveal">
+              <h3>UI/UX</h3>
+              <p>Desain antarmuka yang menjadikan pengalaman membaca lebih nyaman dan menarik.</p>
+              <button class="btn btn--small">Lihat Detail</button>
+            </article>
+            <article class="card portfolio-card reveal">
+              <h3>Ilustrasi Digital</h3>
+              <p>Visualisasi karya seni yang memperkaya narasi budaya yang dibawakan.</p>
+              <button class="btn btn--small">Lihat Detail</button>
+            </article>
+            <article class="card portfolio-card reveal">
+              <h3>Infografis</h3>
+              <p>Visual ringkas yang memudahkan pembaca memahami informasi kompleks.</p>
+              <button class="btn btn--small">Lihat Detail</button>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-label">Timeline Budaya</p>
+            <h2>Jejak Perayaan dan Hari Penting Nusantara</h2>
+          </div>
+          <div class="timeline reveal">
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <h3>Hari Batik Nasional</h3>
+                <p>Momentum memperingati satu warisan tekstil yang menjadi simbol identitas bangsa.</p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <h3>Festival Danau Toba</h3>
+                <p>Perayaan seni, kuliner, dan budaya yang memperluas jejak Sumatra Utara.</p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <h3>Festival Ogoh-ogoh</h3>
+                <p>Ritual masyarakat Bali yang penuh simbol dan semangat kebersamaan.</p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <h3>Hari Wayang Nasional</h3>
+                <p>Penghormatan pada seni tradisi yang menggabungkan narasi dan estetika.</p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <h3>Festival Erau</h3>
+                <p>Perayaan budaya khas Kutai yang tercermin dalam seni, tradisi, dan kesenian lokal.</p>
+              </div>
+            </div>
+            <div class="timeline__item">
+              <div class="timeline__dot"></div>
+              <div class="timeline__content">
+                <h3>Festival Lembah Baliem</h3>
+                <p>Festival yang memamerkan kekayaan budaya masyarakat Pegunungan Tengah Papua.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section--alt">
+        <div class="container">
+          <div class="section-heading reveal">
+            <p class="section-label">Testimoni</p>
+            <h2>Apa Kata Pengunjung</h2>
+          </div>
+          <div class="testimonial-slider reveal">
+            <button class="slider-btn" data-direction="prev" aria-label="Testimoni sebelumnya"><i class="fa-solid fa-chevron-left"></i></button>
+            <div class="testimonial active">
+              <p>“Saya merasa lebih dekat dengan akar budaya Indonesia berkat tulisan dan visual yang ditampilkan.”</p>
+              <strong>— Nabila, Mahasiswa</strong>
+            </div>
+            <div class="testimonial">
+              <p>“Desainnya elegan, informatif, dan sangat cocok untuk memperkenalkan warisan budaya secara modern.”</p>
+              <strong>— Arga, Desainer</strong>
+            </div>
+            <div class="testimonial">
+              <p>“Lentera Nusantara memberi saya inspirasi untuk ikut melestarikan seni dan tradisi daerah.”</p>
+              <strong>— Diah, Penggiat Budaya</strong>
+            </div>
+            <button class="slider-btn" data-direction="next" aria-label="Testimoni berikutnya"><i class="fa-solid fa-chevron-right"></i></button>
+          </div>
+        </div>
+      </section>
+
+      <section class="section">
+        <div class="container author-grid reveal">
+          <img src="assets/img/penulis1.JPG" alt="Foto penulis dengan nuansa budaya" loading="lazy" />
+          <div>
+            <p class="section-label">Tentang Penulis</p>
+            <h2>I Wayan Krisna Saputra</h2>
+            <p>
+              Penulis, fotografer, dan penggiat budaya yang aktif mengangkat kisah-kisah lokal melalui media digital.
+            </p>
+            <ul class="author-list">
+              <li><strong>NIM:</strong> 230030105</li>
+              <li><strong>Pendidikan:</strong> S1 Sistem Informasi</li>
+              <li><strong>Minat:</strong> Fotografi, dokumentasi seni, dan penelitian budaya</li>
+              <li><strong>Keahlian:</strong> Jurnalisme budaya, desain visual, storytelling</li>
+            </ul>
+            <div class="social-links">
+              <a href="#"><i class="fa-brands fa-instagram"></i></a>
+              <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+              <a href="#"><i class="fa-brands fa-github"></i></a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section section--alt">
+        <div class="container contact-grid reveal">
+          <form class="contact-form" id="contact-form">
+            <h2>Hubungi Kami</h2>
+            <div class="form-group">
+              <label for="name">Nama</label>
+              <input id="name" name="name" type="text" required />
+            </div>
+            <div class="form-group">
+              <label for="email">Email</label>
+              <input id="email" name="email" type="email" required />
+            </div>
+            <div class="form-group">
+              <label for="subject">Subjek</label>
+              <input id="subject" name="subject" type="text" required />
+            </div>
+            <div class="form-group">
+              <label for="message">Pesan</label>
+              <textarea id="message" name="message" rows="5" required></textarea>
+            </div>
+            <button type="submit" class="btn btn--primary">Kirim Pesan</button>
+            <p class="form-message" id="form-message" aria-live="polite"></p>
+          </form>
+          <div class="contact-info">
+            <h3>Informasi Kontak</h3>
+            <p><i class="fa-solid fa-envelope"></i> krisnasaputra230030105@gmail.com</p>
+            <p><i class="fa-brands fa-whatsapp"></i> 0895394524652</p>
+            <p><i class="fa-brands fa-instagram"></i> @lenteranusantara</p>
+            <p><i class="fa-brands fa-linkedin"></i> Lentera Nusantara</p>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container footer-grid">
+        <div>
+          <a href="#home" class="logo logo--footer">
+            <img src="assets/icons/logo.svg" alt="Logo Lentera Nusantara" />
+            <span>Lentera Nusantara</span>
+          </a>
+          <p>Menghubungkan kisah, karya, dan identitas Indonesia melalui media digital yang elegan dan informatif.</p>
+        </div>
+        <div>
+          <h3>Menu Cepat</h3>
+          <ul>
+            <li><a href="#about">Tentang</a></li>
+            <li><a href="#articles">Artikel</a></li>
+            <li><a href="#gallery">Galeri</a></li>
+            <li><a href="#contact">Kontak</a></li>
+          </ul>
+        </div>
+        <div>
+          <h3>Artikel Terbaru</h3>
+          <ul>
+            <li>Filosofi Motif Batik</li>
+            <li>Pesona Rumah Gadang</li>
+            <li>Jejak Musik Tradisional</li>
+          </ul>
+        </div>
+        <div>
+          <h3>Berlangganan</h3>
+          <form class="subscribe-form">
+            <input type="email" placeholder="Email Anda" />
+            <button type="submit" class="btn btn--small">Langganan</button>
+          </form>
+          <div class="social-links social-links--footer">
+            <a href="#"><i class="fa-brands fa-instagram"></i></a>
+            <a href="#"><i class="fa-brands fa-linkedin"></i></a>
+            <a href="#"><i class="fa-brands fa-whatsapp"></i></a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>© 2026 Lentera Nusantara. Semua hak cipta dilindungi.</p>
+      </div>
+    </footer>
+
+    <button class="back-to-top" id="back-to-top" aria-label="Kembali ke atas">
+      <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <div class="lightbox" id="lightbox" aria-hidden="true">
+      <button class="lightbox__close" id="lightbox-close" aria-label="Tutup galeri">×</button>
+      <img src="" alt="Preview galeri" id="lightbox-image" />
+    </div>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
